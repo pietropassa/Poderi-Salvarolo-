@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Poderi Salvarolo</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #2c2c2c;
+    background: #f6f4ef;
+}
+
+header {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1500076656116-558758c991c1?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 60px;
+    background: rgba(0,0,0,0.4);
+    padding: 20px;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    color: #4a3b2f;
+    margin-bottom: 20px;
+}
+
+.vini {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.box {
+    flex: 1;
+    min-width: 250px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background: #2c2c2c;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>Poderi Salvarolo</h1>
+        <p>Tradizione vitivinicola nel cuore del Lison-Pramaggiore</p>
+    </div>
+</header>
+
+<section>
+    <h2>La nostra storia</h2>
+    <p>
+        L’azienda agricola <strong>Poderi Salvarolo</strong> nasce nel cuore della denominazione Lison-Pramaggiore,
+        terra vocata alla viticoltura fin dai tempi antichi della Serenissima Repubblica di Venezia.
+    </p>
+    <p>
+        Qui, su terreni fertili e ricchi di storia, la famiglia Passador porta avanti con passione una tradizione
+        vinicola che unisce rispetto per la natura e tecnologie moderne.
+        I vigneti, coltivati con cura su circa 50 ettari, danno vita a vini eleganti,
+        equilibrati e profondamente legati al territorio.
+    </p>
+    <p>
+        Ogni bottiglia racconta un equilibrio tra passato e innovazione, tra cultura contadina e ricerca enologica.
+    </p>
+</section>
+
+<section>
+    <h2>I nostri vini</h2>
+    <div class="vini">
+        <div class="box">
+            <h3>Bianchi</h3>
+            <p>Pinot Grigio<br>Tocai<br>Chardonnay</p>
+        </div>
+        <div class="box">
+            <h3>Rossi</h3>
+            <p>Cabernet Franc<br>Merlot<br>Refosco dal peduncolo rosso</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Galleria</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1471421298428-1513ab720a8e?auto=format&fit=crop&w=800&q=80">
+    </div>
+</section>
+
+<section>
+    <h2>Contatti</h2>
+    <p>
+        <strong>Azienda Agricola Poderi Salvarolo S.S.</strong><br>
+        Via Stradatta 30<br>
+        30020 Pramaggiore (VE)<br><br>
+
+        Tel: +39 0421 200162<br>
+        Fax: +39 0421 203056<br>
+        Email: info@salvarolo.com
+    </p>
+</section>
+
+<footer>
+    © 2026 Poderi Salvarolo - Tutti i diritti riservati
+</footer>
+
+</body>
+</html>
